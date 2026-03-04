@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+  <title>Noticias RetroByte</title>
+  <link>http://www.retrobyte.com/blog</link>
+  <description>Novedades y reposición de consolas retro</description>
+  <item>
+    <title>¡Nuevo stock de Super Nintendo!</title>
+    <link>http://www.retrobyte.com/html/blog/snes-stock.html</link>
+    <description>Acabamos de recibir 10 unidades de SNES en perfecto estado.</description>
+  </item>
+</channel>
+</rss>
